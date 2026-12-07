@@ -2,6 +2,7 @@
 
 ### Original
 
+- [オーセンティック](./songs_authentic)
 - [singlecoil](./songs_singlecoil)
 - [aobadori](./songs_aobadori)
 - [brooklet](./songs_brooklet)
