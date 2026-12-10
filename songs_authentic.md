@@ -42,7 +42,6 @@
 key: F
 
 サビ（たったひとつの〜）  
-⭐︎
 Fsus2/Bb C Fsus2/D Fsus2/A  
 Fsus2/Bb C Fsus2/D F7sus2  
 Fsus2/Bb C Fsus2/D Fsus2/A  
