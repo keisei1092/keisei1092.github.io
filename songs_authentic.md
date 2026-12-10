@@ -36,3 +36,21 @@
 たったひとつの私を ずっと感じててね  
 きみとあることだけが本当の気持ちだよ
 </div>
+
+## Chords
+
+key: F
+
+サビ（たったひとつの〜）  
+⭐︎
+Fsus2/Bb C Fsus2/D Fsus2/A  
+Fsus2/Bb C Fsus2/D F7sus2  
+Fsus2/Bb C Fsus2/D Fsus2/A  
+Fsus2/G Fsus2/A Fsus2/Bb C
+
+Aメロ（ふれればふれる〜）  
+Fsus2/Bb Fsus2
+
+Bメロ（古くなっても〜）  
+Fsus2/Bb Fsus2/A Fsus2/Ab  
+Fsus2/G Fsus2/A Fsus2/Bb Csus4 C
